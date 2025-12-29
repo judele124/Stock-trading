@@ -1,0 +1,6 @@
+services:
+  sm-redis:
+    image: redis:latest
+    container_name: sma-r-c
+    ports:
+      - "6379:6379"
